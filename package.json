@@ -1,0 +1,28 @@
+{
+  "name": "resume-with-reactjs",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Portfolio React de John Doe, développeur web : 6 pages, charte CEF, profil GitHub via API REST.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/nunito-sans": "^5.1.0",
+    "@fortawesome/fontawesome-free": "^6.7.2",
+    "bootstrap": "^5.3.3",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-helmet-async": "^2.0.5",
+    "react-router-dom": "^6.28.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

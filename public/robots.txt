@@ -1,0 +1,7 @@
+# John Doe — portfolio développeur web (React SPA)
+User-agent: *
+Allow: /
+Disallow: /mentions-legales
+Disallow: /mentions-legales.html
+
+Sitemap: https://john-doe.github.io/resume-with-reactjs/sitemap.xml

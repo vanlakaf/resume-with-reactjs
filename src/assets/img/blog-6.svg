@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Illustration de l'article Git — GitHub">
+  <defs>
+    <linearGradient id="fondblog-6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8590c"/>
+      <stop offset="1" stop-color="#8f2d0a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#fondblog-6)"/>
+  <circle cx="400" cy="230" r="150" fill="#ffffff" opacity="0.14"/>
+  <text x="400" y="272" text-anchor="middle" font-family="'Courier New', monospace" font-size="110" font-weight="bold" fill="#ffffff">G</text>
+  <text x="400" y="470" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">Git — GitHub</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 600">
+  <defs>
+    <linearGradient id="fondAvatar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#cde1f8"/>
+      <stop offset="1" stop-color="#8ec0f7"/>
+    </linearGradient>
+    <linearGradient id="vesteAvatar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e1e1e"/>
+      <stop offset="1" stop-color="#444444"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="600" rx="24" fill="url(#fondAvatar)"/>
+  <circle cx="240" cy="255" r="160" fill="none" stroke="#ffffff" stroke-width="8" opacity="0.7"/>
+  <circle cx="240" cy="250" r="95" fill="#1e1e1e"/>
+  <rect x="212" y="320" width="56" height="130" fill="#1e1e1e"/>
+  <path d="M 80 600 C 80 388 400 388 400 600 Z" fill="url(#vesteAvatar)"/>
+  <rect x="204" y="498" width="72" height="48" rx="8" fill="#cde1f8"/>
+  <rect x="214" y="510" width="52" height="8" rx="4" fill="#8ec0f7"/>
+  <rect x="214" y="524" width="36" height="8" rx="4" fill="#8ec0f7"/>
+</svg>

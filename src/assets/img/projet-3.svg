@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Maquette du portfolio d'une photographe">
+  <defs>
+    <linearGradient id="fondP3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3d2c52"/>
+      <stop offset="1" stop-color="#1d1430"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#fondP3)"/>
+  <rect x="90" y="55" width="620" height="390" rx="14" fill="#ffffff"/>
+  <path d="M 90 69 a14 14 0 0 1 14 -14 h 592 a14 14 0 0 1 14 14 v 32 h -620 Z" fill="#e9ecef"/>
+  <circle cx="118" cy="78" r="7" fill="#dc3545"/>
+  <circle cx="142" cy="78" r="7" fill="#ffc107"/>
+  <circle cx="166" cy="78" r="7" fill="#198754"/>
+  <rect x="520" y="70" width="160" height="16" rx="8" fill="#ced4da"/>
+  <rect x="118" y="128" width="564" height="84" rx="10" fill="#495057"/>
+  <text x="140" y="180" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#ffffff">Anna Martin — Photographe</text>
+  <rect x="118" y="232" width="178" height="130" rx="8" fill="#6c757d"/>
+  <rect x="312" y="232" width="178" height="130" rx="8" fill="#adb5bd"/>
+  <rect x="506" y="232" width="176" height="130" rx="8" fill="#6c757d"/>
+  <rect x="118" y="378" width="178" height="38" rx="8" fill="#495057"/>
+  <rect x="312" y="378" width="178" height="38" rx="8" fill="#495057"/>
+  <rect x="506" y="378" width="176" height="38" rx="8" fill="#495057"/>
+  <text x="400" y="482" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#ffffff">Portfolio - HTML5 - CSS3 - JavaScript</text>
+</svg>

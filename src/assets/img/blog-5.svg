@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Illustration de l'article CSS — mobile first">
+  <defs>
+    <linearGradient id="fondblog-5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6610f2"/>
+      <stop offset="1" stop-color="#3b0aa0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#fondblog-5)"/>
+  <circle cx="400" cy="230" r="150" fill="#ffffff" opacity="0.14"/>
+  <text x="400" y="272" text-anchor="middle" font-family="'Courier New', monospace" font-size="110" font-weight="bold" fill="#ffffff">M</text>
+  <text x="400" y="470" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">CSS — mobile first</text>
+</svg>
