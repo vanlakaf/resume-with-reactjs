@@ -1,36 +1,53 @@
-/* ==========================================================================
-   John Doe — Portfolio développeur web (React)
-   Charte graphique :
-   - Police   : Nunito Sans (400 corps de texte, 600 titres et <strong>)
-   - Couleurs : fond #EEE · texte #444 · titres #1e1e1e · <strong> noir
-   - Primaire : #0d6efd
-   ========================================================================== */
+/* 
+John Doe — Portfolio développeur web (React)
+ Charte graphique :
+ - Police   : Nunito Sans (400 corps de texte, 600 titres et <strong>)
+ - Couleurs : fond #EEE · texte #444 · titres #1e1e1e · <strong> noir
+ - Primaire : #0d6efd
+*/
 
 :root {
   --jd-primary: #0d6efd;
   --jd-text: #444;
   --jd-title: #1e1e1e;
-  --jd-bg: #EEE;
+  --jd-bg: #eee;
   --jd-black: #000;
   --jd-nav-hover: rgba(255, 255, 255, 0.8); /* survol navigation imposé */
-  --jd-icon-hover: #cde1f8;                 /* survol icônes services imposé */
-  --jd-top-hover: #298eff;                  /* survol retour en haut imposé */
+  --jd-icon-hover: #cde1f8; /* survol icônes services imposé */
+  --jd-top-hover: #298eff; /* survol retour en haut imposé */
 }
 
-/* ------------------------------ Base ----------------------------------- */
+/*  Base */
 html {
   scroll-behavior: smooth;
 }
 
 body {
-  font-family: "Nunito Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-family:
+    "Nunito Sans",
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    Roboto,
+    Arial,
+    sans-serif;
   font-weight: 400;
   background-color: var(--jd-bg);
   color: var(--jd-text);
 }
 
-h1, h2, h3, h4, h5, h6,
-.h1, .h2, .h3, .h4, .h5, .h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6 {
   font-weight: 600;
   color: var(--jd-title);
 }
@@ -51,20 +68,20 @@ article {
   top: -3.5rem;
   left: 1rem;
   z-index: 2000;
-  transition: top .3s ease;
+  transition: top 0.3s ease;
 }
 .skip-link:focus {
-  top: .75rem;
+  top: 0.75rem;
 }
 
-/* ---------------------- Header / navigation ---------------------------- */
+/*  Header / navigation */
 .main-nav {
   background-color: var(--jd-title);
-  box-shadow: 0 .25rem 1rem rgba(0, 0, 0, .2);
+  box-shadow: 0 0.25rem 1rem rgba(0, 0, 0, 0.2);
 }
 
 .navbar-brand {
-  letter-spacing: .03em;
+  letter-spacing: 0.03em;
 }
 .brand-accent {
   color: var(--jd-primary);
@@ -73,34 +90,35 @@ article {
 .main-nav .navbar-nav .nav-link {
   text-transform: uppercase; /* liens de navigation en majuscules */
   font-weight: 600;
-  letter-spacing: .04em;
-  color: rgba(255, 255, 255, .75);
-  transition: color .3s ease;
+  letter-spacing: 0.04em;
+  color: rgba(255, 255, 255, 0.75);
+  transition: color 0.3s ease;
 }
 .main-nav .navbar-nav .nav-link:hover,
 .main-nav .navbar-nav .nav-link:focus {
-  color: var(--jd-nav-hover);           /* blanc, transparence 0.8 */
+  color: var(--jd-nav-hover); /* blanc, transparence 0.8 */
 }
 .main-nav .navbar-nav .nav-link.active {
-  color: #9ec5fe;                       /* nuance claire du bleu primaire */
+  color: #9ec5fe; /* nuance claire du bleu primaire */
 }
 
 @media (max-width: 991.98px) {
   .main-nav .navbar-collapse {
     background-color: var(--jd-title);
-    margin-top: .75rem;
+    margin-top: 0.75rem;
     padding: 1rem;
-    border-radius: .5rem;
+    border-radius: 0.5rem;
   }
 }
 
-/* ---------------------- Hero de la page d'accueil ---------------------- */
+/*  Hero de la page d'accueil */
 .hero {
   position: relative;
   min-height: 100vh;
   display: flex;
   align-items: center;
-  background: var(--jd-title) url("../assets/img/hero-bg.svg") center / cover no-repeat;
+  background: var(--jd-title) url("../assets/img/hero-bg.svg") center / cover
+    no-repeat;
 }
 .hero::before {
   content: "";
@@ -113,17 +131,18 @@ article {
   z-index: 1;
 }
 .hero-title {
-  text-shadow: 0 2px 14px rgba(0, 0, 0, .45);
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.45);
 }
 .hero-subtitle {
   color: #f1f3f5;
 }
 
-/* ---------------------- Bandeau des pages internes --------------------- */
+/*  Bandeau des pages internes */
 .page-hero {
   position: relative;
   padding: 9rem 0 3.5rem;
-  background: var(--jd-title) url("../assets/img/hero-bg.svg") center / cover no-repeat;
+  background: var(--jd-title) url("../assets/img/hero-bg.svg") center / cover
+    no-repeat;
 }
 .page-hero::before {
   content: "";
@@ -140,7 +159,7 @@ article {
   color: #fff;
 }
 
-/* ------------------------------ Sections ------------------------------- */
+/*  Sections - */
 .section {
   padding: 5rem 0;
 }
@@ -152,7 +171,7 @@ article {
 .section-title {
   position: relative;
   margin-bottom: 2.5rem;
-  padding-bottom: .75rem;
+  padding-bottom: 0.75rem;
 }
 .section-title::after {
   content: "";
@@ -160,30 +179,32 @@ article {
   bottom: 0;
   left: 0;
   width: 4rem;
-  height: .25rem;
-  border-radius: .25rem;
+  height: 0.25rem;
+  border-radius: 0.25rem;
   background-color: var(--jd-primary);
 }
 
-/* ------------------------------ À propos ------------------------------- */
+/*  À propos - */
 .about-photo {
   border-radius: 1rem;
-  box-shadow: 0 1.25rem 2.5rem rgba(0, 0, 0, .18);
+  box-shadow: 0 1.25rem 2.5rem rgba(0, 0, 0, 0.18);
 }
 
 .progress {
-  height: .8rem;
-  border-radius: .5rem;
+  height: 0.8rem;
+  border-radius: 0.5rem;
 }
 .progress-bar {
   background-color: var(--jd-primary);
 }
 
-/* ------------------------------ Services ------------------------------- */
+/*  Services - */
 .service-icon {
   font-size: 2.6rem;
   color: var(--jd-primary);
-  transition: color .3s ease, transform .3s ease;
+  transition:
+    color 0.3s ease,
+    transform 0.3s ease;
 }
 .service-item:hover .service-icon {
   color: var(--jd-icon-hover); /* #cde1f8 au survol de l'article */
@@ -194,30 +215,34 @@ article {
   background-color: #fff;
   border: 0;
   border-radius: 1rem;
-  box-shadow: 0 .5rem 1.5rem rgba(0, 0, 0, .08);
-  transition: transform .3s ease, box-shadow .3s ease;
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.08);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 .service-item:hover .service-card {
   transform: translateY(-6px);
-  box-shadow: 0 1rem 2rem rgba(0, 0, 0, .15);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.15);
 }
 
-/* -------------------- Cartes réalisations et blog ---------------------- */
+/*  Cartes réalisations et blog */
 .media-card {
   border: 0;
   border-radius: 1rem;
   overflow: hidden;
-  transition: transform .3s ease, box-shadow .3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 .media-card:hover {
   transform: translateY(-6px);
-  box-shadow: 0 1rem 2rem rgba(0, 0, 0, .18);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.18);
 }
 .media-card .card-img-wrapper {
   overflow: hidden;
 }
 .media-card img {
-  transition: transform .5s ease;
+  transition: transform 0.5s ease;
 }
 .media-card:hover img {
   transform: scale(1.06);
@@ -225,7 +250,7 @@ article {
 .media-card .card-title a {
   color: inherit;
   text-decoration: none;
-  transition: color .3s ease;
+  transition: color 0.3s ease;
 }
 .media-card .card-title a:hover,
 .media-card .card-title a:focus {
@@ -236,10 +261,11 @@ article {
   background-color: transparent;
 }
 
-/* ------------------------------ Contact -------------------------------- */
+/*  Contact -- */
 .contact-section {
   position: relative;
-  background: var(--jd-title) url("../assets/img/contact-bg.svg") center / cover no-repeat;
+  background: var(--jd-title) url("../assets/img/contact-bg.svg") center / cover
+    no-repeat;
 }
 .contact-section::before {
   content: "";
@@ -255,7 +281,7 @@ article {
 .contact-card {
   background-color: #fff;
   border-radius: 1rem;
-  box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, .18);
+  box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.18);
 }
 
 .contact-map iframe {
@@ -263,25 +289,25 @@ article {
   width: 100%;
   border: 0;
   border-radius: 1rem;
-  box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, .18);
+  box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.18);
 }
 
-/* ------------------------------ Footer --------------------------------- */
+/*  Footer --- */
 .site-footer {
   background-color: var(--jd-title);
-  color: rgba(255, 255, 255, .8);
+  color: rgba(255, 255, 255, 0.8);
 }
 .site-footer h2 {
   margin-bottom: 1rem;
   font-size: 1rem;
-  letter-spacing: .06em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: #fff;
 }
 .site-footer a {
-  color: rgba(255, 255, 255, .8);
+  color: rgba(255, 255, 255, 0.8);
   text-decoration: none;
-  transition: color .3s ease;
+  transition: color 0.3s ease;
 }
 .site-footer a:hover,
 .site-footer a:focus {
@@ -289,12 +315,12 @@ article {
 }
 
 .footer-links li {
-  margin-bottom: .45rem;
+  margin-bottom: 0.45rem;
 }
 
 .footer-social {
   display: flex;
-  gap: .75rem;
+  gap: 0.75rem;
   margin-bottom: 0;
   padding-left: 0;
   list-style: none;
@@ -307,8 +333,11 @@ article {
   height: 2.6rem;
   border-radius: 50%;
   font-size: 1.15rem;
-  background-color: rgba(255, 255, 255, .1);
-  transition: background-color .3s ease, transform .3s ease, color .3s ease;
+  background-color: rgba(255, 255, 255, 0.1);
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease,
+    color 0.3s ease;
 }
 .footer-social a:hover,
 .footer-social a:focus {
@@ -318,13 +347,13 @@ article {
 }
 
 .footer-bottom {
-  border-top: 1px solid rgba(255, 255, 255, .15);
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
 }
 .footer-bottom a {
   text-decoration: underline;
 }
 
-/* ---------------------- Bouton « retour en haut » ---------------------- */
+/*  Bouton << retour en haut >> */
 .back-to-top {
   position: fixed;
   right: 1.25rem;
@@ -339,11 +368,15 @@ article {
   border-radius: 50%;
   background-color: var(--jd-primary);
   color: #fff;
-  box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .25);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.25);
   opacity: 0;
   visibility: hidden;
   transform: translateY(1rem);
-  transition: opacity .3s ease, visibility .3s ease, transform .3s ease, background-color .3s ease;
+  transition:
+    opacity 0.3s ease,
+    visibility 0.3s ease,
+    transform 0.3s ease,
+    background-color 0.3s ease;
 }
 .back-to-top.is-visible {
   opacity: 1;
@@ -356,7 +389,7 @@ article {
   color: #fff;
 }
 
-/* --------------- Accessibilité : mouvement réduit ---------------------- */
+/*  Accessibilité : mouvement réduit */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

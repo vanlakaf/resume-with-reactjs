@@ -1,5 +1,5 @@
-import { useEffect } from 'react';
-import { useLocation } from 'react-router-dom';
+import { useEffect } from "react";
+import { useLocation } from "react-router-dom";
 
 /* Remonte en haut à chaque changement de page,
    ou rejoint l'ancre (#projet-…, #article-…) lorsqu'un hash est présent. */
@@ -10,7 +10,7 @@ export default function ScrollManager() {
     if (hash) {
       const target = document.getElementById(hash.slice(1));
       if (target) {
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
         return;
       }
     }

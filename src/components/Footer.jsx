@@ -1,6 +1,6 @@
-import { Link } from 'react-router-dom';
-import { projects } from '../data/projects.js';
-import { articles } from '../data/articles.js';
+import { Link } from "react-router-dom";
+import { projects } from "../data/projects.js";
+import { articles } from "../data/articles.js";
 
 /* Footer identique sur toutes les pages : 4 colonnes de largeur égale. */
 export default function Footer() {
@@ -17,8 +17,13 @@ export default function Footer() {
             <h2 className="h6">Contact</h2>
             <address>
               <p className="mb-1">
-                <i className="fa-solid fa-location-dot me-2" aria-hidden="true"></i>
-                12 rue des Développeurs<br />75011 Paris, France
+                <i
+                  className="fa-solid fa-location-dot me-2"
+                  aria-hidden="true"
+                ></i>
+                12 rue des Développeurs
+                <br />
+                75011 Paris, France
               </p>
               <p className="mb-1">
                 <i className="fa-solid fa-phone me-2" aria-hidden="true"></i>
@@ -26,23 +31,43 @@ export default function Footer() {
               </p>
               <p className="mb-3">
                 <i className="fa-solid fa-envelope me-2" aria-hidden="true"></i>
-                <a href="mailto:contact@john-doe-dev.fr">contact@john-doe-dev.fr</a>
+                <a href="mailto:contact@john-doe-dev.fr">
+                  contact@john-doe-dev.fr
+                </a>
               </p>
             </address>
             <ul className="footer-social">
               <li>
-                <a href="https://github.com/github-john-doe" target="_blank" rel="noopener noreferrer nofollow" aria-label="Profil GitHub de John Doe">
+                <a
+                  href="https://github.com/github-john-doe"
+                  target="_blank"
+                  rel="noopener noreferrer nofollow"
+                  aria-label="Profil GitHub de John Doe"
+                >
                   <i className="fa-brands fa-github" aria-hidden="true"></i>
                 </a>
               </li>
               <li>
-                <a href="https://twitter.com/john_doe" target="_blank" rel="noopener noreferrer nofollow" aria-label="Profil Twitter / X de John Doe">
+                <a
+                  href="https://twitter.com/john_doe"
+                  target="_blank"
+                  rel="noopener noreferrer nofollow"
+                  aria-label="Profil Twitter / X de John Doe"
+                >
                   <i className="fa-brands fa-x-twitter" aria-hidden="true"></i>
                 </a>
               </li>
               <li>
-                <a href="https://www.linkedin.com/in/john-doe" target="_blank" rel="noopener noreferrer nofollow" aria-label="Profil LinkedIn de John Doe">
-                  <i className="fa-brands fa-linkedin-in" aria-hidden="true"></i>
+                <a
+                  href="https://www.linkedin.com/in/john-doe"
+                  target="_blank"
+                  rel="noopener noreferrer nofollow"
+                  aria-label="Profil LinkedIn de John Doe"
+                >
+                  <i
+                    className="fa-brands fa-linkedin-in"
+                    aria-hidden="true"
+                  ></i>
                 </a>
               </li>
             </ul>
@@ -52,11 +77,21 @@ export default function Footer() {
           <div className="col-12 col-md-6 col-lg-3">
             <h2 className="h6">Navigation</h2>
             <ul className="list-unstyled footer-links">
-              <li><Link to="/">Accueil</Link></li>
-              <li><Link to="/services">Services</Link></li>
-              <li><Link to="/blog">Blog</Link></li>
-              <li><Link to="/contact">Contact</Link></li>
-              <li><Link to="/mentions-legales">Mentions légales</Link></li>
+              <li>
+                <Link to="/">Accueil</Link>
+              </li>
+              <li>
+                <Link to="/services">Services</Link>
+              </li>
+              <li>
+                <Link to="/blog">Blog</Link>
+              </li>
+              <li>
+                <Link to="/contact">Contact</Link>
+              </li>
+              <li>
+                <Link to="/mentions-legales">Mentions légales</Link>
+              </li>
             </ul>
           </div>
 
@@ -66,7 +101,9 @@ export default function Footer() {
             <ul className="list-unstyled footer-links">
               {lastProjects.map((project) => (
                 <li key={project.id}>
-                  <Link to={`/realisations#${project.id}`}>{project.title}</Link>
+                  <Link to={`/realisations#${project.id}`}>
+                    {project.title}
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -92,8 +129,15 @@ export default function Footer() {
             ©&nbsp;{year}&nbsp;<strong>John Doe</strong> — Tous droits réservés.
           </p>
           <p className="mb-0 small">
-            Site construit avec{' '}
-            <a href="https://getbootstrap.com" target="_blank" rel="noopener noreferrer nofollow">Bootstrap&nbsp;5</a> et React.
+            Site construit avec{" "}
+            <a
+              href="https://getbootstrap.com"
+              target="_blank"
+              rel="noopener noreferrer nofollow"
+            >
+              Bootstrap&nbsp;5
+            </a>{" "}
+            et React.
           </p>
         </div>
       </div>

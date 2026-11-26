@@ -3,7 +3,14 @@ export default function ArticleCard({ article }) {
     <article className="col-md-6 col-lg-4" id={article.id}>
       <div className="card media-card h-100 shadow-sm">
         <div className="card-img-wrapper">
-          <img src={article.image} className="card-img-top" alt={article.alt} width="800" height="500" loading="lazy" />
+          <img
+            src={article.image}
+            className="card-img-top"
+            alt={article.alt}
+            width="800"
+            height="500"
+            loading="lazy"
+          />
         </div>
         <div className="card-body">
           <p className="card-text small text-body-secondary mb-2">
@@ -20,7 +27,8 @@ export default function ArticleCard({ article }) {
         </div>
         <div className="card-footer pt-0 px-3 pb-3">
           <a className="btn btn-outline-primary btn-sm" href={`#${article.id}`}>
-            Lire l'article <i className="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i>
+            Lire l'article{" "}
+            <i className="fa-solid fa-arrow-right ms-1" aria-hidden="true"></i>
           </a>
         </div>
       </div>
