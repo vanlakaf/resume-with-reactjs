@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Portfolio React de John Doe, développeur web : 6 pages, charte CEF, profil GitHub via API REST.",
   "scripts": {
-    "dev": "vite",
+    "dev": "vite --port 6003",
     "build": "vite build",
     "preview": "vite preview"
   },

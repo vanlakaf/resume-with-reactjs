@@ -1,7 +1,7 @@
 export default function ArticleCard({ article }) {
   return (
     <article className="col-md-6 col-lg-4" id={article.id}>
-      <div className="card media-card h-100 shadow-sm">
+      <div className="card media-card h-70 shadow-sm">
         <div className="card-img-wrapper">
           <img
             src={article.image}
